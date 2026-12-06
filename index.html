@@ -238,6 +238,13 @@
       .browser--purple .b-cta { background: linear-gradient(90deg, #7c3aed, #a855f7); color: #ffffff; }
       .browser--purple .b-row { background: rgba(124, 58, 237, 0.13); border-color: rgba(168, 85, 247, 0.3); color: #ddd2f5; }
       .browser--purple .b-row strong { color: #c084fc; }
+      /* Card do curso no celular: nada passa da largura do card e o título não fica atrás do cabeçalho fixo */
+      .case--purple { scroll-margin-top: 96px; }
+      .case--purple .case-grid > * { min-width: 0; }
+      .case--purple .browser { width: min(340px, 100%); max-width: 100%; }
+      .case--purple .browser-body, .case--purple .b-rows, .case--purple .b-row { min-width: 0; }
+      .case--purple .b-row span { min-width: 0; overflow-wrap: break-word; }
+      .case--purple h3 { overflow-wrap: break-word; }
 
       /* Terceiro projeto — ANZULY CODE PIZZARIA: card inteiro vermelho e preto, na identidade da logo */
       .case--red {
