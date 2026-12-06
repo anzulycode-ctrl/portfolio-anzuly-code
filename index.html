@@ -267,6 +267,11 @@
       .browser--red .b-cta { background: linear-gradient(90deg, #b91c1c, #e63329); color: #ffffff; }
       .browser--red .b-row { background: rgba(220, 38, 38, 0.12); border-color: rgba(220, 38, 38, 0.32); color: #f5dede; }
       .browser--red .b-row strong { color: #fca5a5; }
+      /* Card da pizzaria no celular: nada passa da largura do card e o título não fica atrás do cabeçalho fixo */
+      .case--red { scroll-margin-top: 96px; }
+      .case--red .case-grid > * { min-width: 0; }
+      .case--red .browser { width: min(340px, 100%); }
+      .case--red h3 { overflow-wrap: break-word; }
 
       /* Serviços */
       .services { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
@@ -528,11 +533,11 @@
               <div>
                 <span class="case-tag demo">Demonstração · Sistema completo</span>
                 <h3><span class="accent">ANZULY CODE PIZZARIA</span> — App de Pedidos</h3>
-                <p class="case-lead">Sistema completo de pedidos para pizzaria: o cliente pede pelo site, a loja gerencia tudo no painel e o entregador confirma a entrega com código.</p>
+                <p class="case-lead">Sistema de pedidos para pizzaria: cliente, painel da loja e entregador conectados em um só lugar.</p>
                 <ul class="case-features">
-                  <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Cliente:</strong> Monte sua pizza do seu jeito e acompanhe o pedido por código, em tempo real</span></li>
-                  <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Painel da loja profissional:</strong> pedidos, cardápio editável, promoções e relatórios em um só lugar</span></li>
-                  <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Entregador:</strong> confirma cada entrega com código de confirmação — sem entrega marcada por engano</span></li>
+                  <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Cliente:</strong> monte sua pizza e acompanhe por código</span></li>
+                  <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Painel da loja:</strong> pedidos, cardápio editável e relatórios</span></li>
+                  <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Entregador:</strong> entrega confirmada com código</span></li>
                 </ul>
                 <div class="case-ctas">
                   <a class="btn btn-primary" href="https://pizzaria-anzuly-code.vercel.app" target="_blank" rel="noopener">Ver site
