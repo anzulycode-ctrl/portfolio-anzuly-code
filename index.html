@@ -280,6 +280,40 @@
       .case--red .browser { width: min(340px, 100%); }
       .case--red h3 { overflow-wrap: break-word; }
 
+      /* Quarto projeto — ANZULY CODE - MODAS: card inteiro dourado e preto, na identidade da loja */
+      .case--gold {
+        border-color: rgba(212, 175, 55, 0.5);
+        background: linear-gradient(150deg, #241a05 0%, #171106 55%, #0c0903 100%);
+        box-shadow: 0 24px 60px rgba(212, 175, 55, 0.14);
+      }
+      .case--gold h3 .accent { color: #e8b64c; }
+      .case--gold .case-tag.demo {
+        background: rgba(212, 175, 55, 0.14); color: #f5d97e; border-color: rgba(212, 175, 55, 0.5);
+      }
+      .case--gold .case-features li svg { color: #f5d97e; }
+      .case--gold .btn-primary {
+        background: linear-gradient(90deg, #a67c00, #d4af37); color: #241a00;
+        box-shadow: 0 8px 26px rgba(212, 175, 55, 0.38);
+      }
+      .case--gold .btn-primary:hover { box-shadow: 0 12px 30px rgba(212, 175, 55, 0.5); }
+      /* Mockup do site da loja de roupas em CSS */
+      .browser--gold { border-color: rgba(212, 175, 55, 0.45); }
+      .browser--gold .browser-bar { background: #1d1505; border-bottom-color: rgba(212, 175, 55, 0.3); }
+      .browser--gold .b-dots span { background: rgba(245, 217, 126, 0.55); }
+      .browser--gold .browser-url { background: #120d03; border-color: rgba(212, 175, 55, 0.32); color: #d9c9a5; }
+      .browser--gold .browser-body { background: linear-gradient(165deg, #2a1e08 0%, #171106 55%, #0c0903 100%); }
+      .browser--gold .b-logo-name .gold { color: #d4af37; }
+      .browser--gold .b-tagline { color: #f5d97e; }
+      .browser--gold .b-sub { color: #eee3c8; }
+      .browser--gold .b-cta { background: linear-gradient(90deg, #a67c00, #d4af37); color: #241a00; }
+      .browser--gold .b-row { background: rgba(212, 175, 55, 0.12); border-color: rgba(212, 175, 55, 0.32); color: #f5edd8; }
+      .browser--gold .b-row strong { color: #f5d97e; }
+      /* Card da loja de roupas no celular: nada passa da largura do card e o título não fica atrás do cabeçalho fixo */
+      .case--gold { scroll-margin-top: 96px; }
+      .case--gold .case-grid > * { min-width: 0; }
+      .case--gold .browser { width: min(340px, 100%); }
+      .case--gold h3 { overflow-wrap: break-word; }
+
       /* Serviços */
       .services { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
       .service {
@@ -572,6 +606,50 @@
                     <span class="b-cta">Pedir agora</span>
                     <div class="b-rows">
                       <div class="b-row"><span>Monte sua pizza</span><strong>P · M · G · GG</strong></div>
+                      <div class="b-row"><span>Acompanhamento</span><strong>por código</strong></div>
+                      <div class="b-row"><span>Cupom ANZULY10</span><strong>10% off</strong></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case case--gold">
+            <div class="case-grid">
+              <div>
+                <span class="case-tag demo">Demonstração · Loja completa</span>
+                <h3><span class="accent">ANZULY CODE - MODAS</span> — Loja de Roupas</h3>
+                <ul class="case-features">
+                  <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Cliente:</strong> catálogo streetwear, sacola e acompanhamento por código</span></li>
+                  <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Painel da loja:</strong> pedidos com resumo no WhatsApp, produtos e promoções</span></li>
+                </ul>
+                <div class="case-ctas">
+                  <a class="btn btn-primary" href="https://anzuly-code-modas.vercel.app" target="_blank" rel="noopener">Ver site
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                  </a>
+                  <a class="btn btn-ghost" href="https://wa.me/5533998797281" target="_blank" rel="noopener">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    Chamar no WhatsApp
+                  </a>
+                </div>
+              </div>
+              <div class="case-visual" aria-hidden="true">
+                <div class="browser browser--gold">
+                  <div class="browser-bar">
+                    <div class="b-dots"><span></span><span></span><span></span></div>
+                    <span class="browser-url">anzuly-code-modas.vercel.app</span>
+                  </div>
+                  <div class="browser-body">
+                    <div class="b-logo">
+                      <p class="b-logo-name">ANZULY <span class="gold">CODE</span></p>
+                      <span class="b-logo-pill" style="border-color:#d4af37"><svg width="9" height="9" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="color:#e8b64c"><path d="M8 5v14l11-7z"/></svg>MODAS</span>
+                    </div>
+                    <p class="b-tagline">Sempre com você</p>
+                    <p class="b-sub">Catálogo streetwear com tamanhos e cores, sacola e acompanhamento do pedido por código.</p>
+                    <span class="b-cta">Ver produtos</span>
+                    <div class="b-rows">
+                      <div class="b-row"><span>Catálogo</span><strong>Streetwear</strong></div>
                       <div class="b-row"><span>Acompanhamento</span><strong>por código</strong></div>
                       <div class="b-row"><span>Cupom ANZULY10</span><strong>10% off</strong></div>
                     </div>
