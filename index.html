@@ -629,9 +629,9 @@
       .env-card .icon{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:rgba(47,125,246,.16);color:var(--violet);margin-bottom:.9rem}
       .env-card h3{font-size:1.02rem;margin-bottom:.4rem}.env-card p{color:var(--ink-2);font-size:.92rem}
       .env-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
-      .env-shots figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
-      .env-shots img{width:100%;height:180px;object-fit:cover;object-position:top center;display:block}
-      .env-shots figcaption{padding:.7rem .85rem;background:var(--panel);color:var(--ink-2);font-size:.85rem;font-weight:700}
+      .env-shots figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;background:#02060f}
+      .env-shots img{width:100%;max-width:100%;height:200px;object-fit:contain;object-position:top center;display:block;background:#02060f}
+      .env-shots figcaption{padding:.7rem .85rem;background:var(--panel);color:var(--ink-2);font-size:.85rem;font-weight:700;margin-top:auto}
       .seg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
       .seg-card{border:1px solid var(--line-soft);border-radius:var(--radius);background:var(--panel);padding:1.25rem}
       .seg-card h3{font-size:1rem;margin-bottom:.35rem}.seg-card p{color:var(--ink-2);font-size:.9rem}
@@ -695,20 +695,22 @@
       .projects-grid .case--green { order: 6; }
       .projects-grid .case-grid { display: flex; flex-direction: column; gap: 0; padding: 0; flex: 1; width: 100%; }
       .projects-grid .case-grid > div:not(.case-visual) { display: flex; flex-direction: column; flex: 1; padding: 1.35rem 1.5rem 1.5rem; }
-      .projects-grid .case-visual { order: -1; width: 100%; height: 212px; flex: none; overflow: hidden; display: flex; align-items: center; justify-content: center; border-bottom: 1px solid var(--line-soft); background: rgba(3, 8, 20, 0.35); }
-      .projects-grid .browser { width: 100%; height: 100%; border: none; border-radius: 0; box-shadow: none; display: flex; flex-direction: column; }
+      .projects-grid .case-visual { order: -1; width: 100%; height: 268px; flex: none; overflow: hidden; display: flex; align-items: center; justify-content: center; border-bottom: 1px solid var(--line-soft); background: rgba(3, 8, 20, 0.35); padding: 1rem 1rem 0; }
+      .projects-grid .browser { width: 100%; height: 100%; border: 1px solid var(--line-soft); border-bottom: none; border-radius: 14px 14px 0 0; box-shadow: 0 16px 34px rgba(2, 6, 18, 0.4); display: flex; flex-direction: column; overflow: hidden; background: #02060f; }
       .projects-grid .browser-bar { flex: none; }
-      .projects-grid .browser > img.shot-img { flex: 1; min-height: 0; width: 100%; object-fit: cover; object-position: top center; }
-      .projects-grid .phone { width: 118px; padding: 0.45rem; }
-      .projects-grid .phone-screen.shot { height: 192px; border-radius: 20px; }
-      .projects-grid .phone-screen.shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+      .projects-grid .browser > img.shot-img { flex: 1; min-height: 0; width: 100%; max-width: 100%; object-fit: contain; object-position: top center; background: #02060f; }
+      .projects-grid .phone { width: 148px; padding: 0.45rem; }
+      .projects-grid .phone-screen.shot { height: 224px; border-radius: 20px; }
+      .projects-grid .phone-screen.shot img { width: 100%; height: 100%; max-width: 100%; object-fit: cover; object-position: top center; }
       .projects-grid .case h3 { font-size: 1.32rem; margin-top: 0.85rem; }
       .projects-grid .case-lead { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
       .projects-grid .case-features, .projects-grid .portals, .projects-grid .case-meta, .projects-grid .shot-caption, .projects-grid .btn-wa { display: none; }
       .projects-grid .case-ctas { margin-top: auto; padding-top: 1.3rem; flex-wrap: nowrap; }
       .projects-grid .case-ctas .btn { flex: 1; }
       @media (max-width: 680px) {
-        .projects-grid .case-visual { height: 196px; }
+        .projects-grid .case-visual { height: 238px; padding: 0.8rem 0.8rem 0; }
+        .projects-grid .phone { width: 128px; }
+        .projects-grid .phone-screen.shot { height: 184px; }
         .projects-grid .case-grid > div:not(.case-visual) { padding: 1.2rem 1.15rem 1.3rem; }
         .projects-grid .case-ctas { flex-wrap: wrap; }
         .projects-grid .case-ctas .btn { flex: 1 1 100%; }
@@ -987,7 +989,7 @@
             <li><strong>Experiência do usuário</strong><span>Telas claras e didáticas, fáceis para cliente e equipe usarem.</span></li>
             <li><strong>Tecnologia moderna</strong><span>Base atual, leve e preparada para evoluir sem recomeçar do zero.</span></li>
             <li><strong>Responsividade total</strong><span>Experiência impecável no celular, tablet e computador.</span></li>
-            <li><strong>Segurança</strong><span>Acesso individual e dados protegidos em cada sistema.</span></li>
+            <li><strong>Segurança</strong><span>No app de ponto, acesso por crachá e PIN de 4 dígitos — cada pessoa vê só os próprios dados.</span></li>
             <li><strong>Escalabilidade e suporte</strong><span>Arquitetura que acompanha o crescimento, com suporte após a entrega.</span></li>
           </ul>
         </div>
@@ -1346,12 +1348,12 @@
               <article class="svc">
                 <div class="icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></div>
                 <h3>Lojas Virtuais</h3>
-                <p>Venda online com segurança e praticidade.</p>
+                <p>Venda online com catálogo, sacola e acompanhamento do pedido.</p>
               </article>
               <article class="svc">
                 <div class="icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></svg></div>
                 <h3>Aplicativos e PWAs</h3>
-                <p>Aplicativos instaláveis no celular, rápidos e que funcionam offline.</p>
+                <p>Aplicativos instaláveis no celular, sem baixar de loja de apps. O offline de verdade é o do app de ponto, que continua registrando sem internet.</p>
               </article>
               <article class="svc">
                 <div class="icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg></div>
@@ -1411,10 +1413,10 @@
             <div class="tech"><p class="t-name"><span class="t-dot"></span>HTML</p><p>A estrutura de cada página e sistema, organizada e acessível.</p></div>
             <div class="tech"><p class="t-name"><span class="t-dot"></span>CSS</p><p>O visual: layout responsivo, identidade de cada marca e acabamento fino.</p></div>
             <div class="tech"><p class="t-name"><span class="t-dot"></span>JavaScript</p><p>A interatividade: cálculos ao vivo, painéis, filtros e experiências dinâmicas.</p></div>
-            <div class="tech"><p class="t-name"><span class="t-dot"></span>Supabase</p><p>Banco de dados e autenticação seguros para os sistemas que guardam informações.</p></div>
-            <div class="tech"><p class="t-name"><span class="t-dot"></span>PostgreSQL</p><p>O banco de dados robusto que organiza e protege os dados dos sistemas.</p></div>
+            <div class="tech"><p class="t-name"><span class="t-dot"></span>Supabase</p><p>Banco de dados dos sistemas que guardam informações, como o app de ponto, com acesso por crachá e PIN.</p></div>
+            <div class="tech"><p class="t-name"><span class="t-dot"></span>PostgreSQL</p><p>O banco de dados que organiza as informações dos sistemas que precisam guardar dados.</p></div>
             <div class="tech"><p class="t-name"><span class="t-dot"></span>Vercel</p><p>Hospedagem rápida e estável, com o site no ar em endereço próprio.</p></div>
-            <div class="tech"><p class="t-name"><span class="t-dot"></span>PWA</p><p>Aplicativos instaláveis no celular, que funcionam até sem internet.</p></div>
+            <div class="tech"><p class="t-name"><span class="t-dot"></span>PWA</p><p>Aplicativos instaláveis no celular. O funcionamento sem internet é o da Calculadora de Ponto + ANZULY RH, que continua registrando mesmo offline.</p></div>
           </div>
         </div>
       </section>
@@ -1432,7 +1434,7 @@
             <div class="diff"><div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Design profissional</h3><p>Identidade consistente, hierarquia clara e acabamento revisado tela por tela.</p></div>
             <div class="diff"><div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Experiência responsiva</h3><p>Celular como prioridade, sem cortes nem rolagem lateral em nenhum aparelho.</p></div>
             <div class="diff"><div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Arquitetura organizada</h3><p>Ambientes separados por perfil: cliente, gestão e administração.</p></div>
-            <div class="diff"><div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Segurança</h3><p>Acesso individual, dados protegidos e boas práticas em cada etapa.</p></div>
+            <div class="diff"><div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Segurança</h3><p>Acesso por perfil: no app de ponto, entrada por número do crachá e PIN de 4 dígitos — cada pessoa vê apenas os próprios dados.</p></div>
             <div class="diff"><div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Código bem estruturado</h3><p>Base limpa e organizada, fácil de manter e de evoluir.</p></div>
             <div class="diff"><div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Facilidade de gerenciamento</h3><p>Painéis didáticos: a equipe gerencia produtos, pedidos e usuários sem depender de programador.</p></div>
             <div class="diff"><div class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Possibilidade de expansão</h3><p>O projeto cresce junto com a empresa, com novas funções quando precisar.</p></div>
@@ -1502,7 +1504,7 @@
             </details>
             <details class="faq-item">
               <summary>Os sistemas funcionam pelo celular?<svg class="faq-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
-              <div class="faq-body"><p>Sim. Tudo é desenvolvido de forma responsiva, com a experiência no celular como prioridade, e pode funcionar como PWA: um aplicativo instalável na tela inicial, sem precisar de loja de aplicativos.</p></div>
+              <div class="faq-body"><p>Sim. Tudo é desenvolvido de forma responsiva, com a experiência no celular como prioridade, e pode funcionar como PWA: um aplicativo instalável na tela inicial, sem precisar de loja de aplicativos. O funcionamento sem internet, com os registros guardados no aparelho, é o da Calculadora de Ponto + ANZULY RH; os demais sistemas precisam de conexão para carregar e atualizar as informações.</p></div>
             </details>
             <details class="faq-item">
               <summary>É possível integrar com WhatsApp?<svg class="faq-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
@@ -1510,7 +1512,7 @@
             </details>
             <details class="faq-item">
               <summary>Vocês oferecem manutenção?<svg class="faq-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
-              <div class="faq-body"><p>Sim. O suporte continua mesmo após a entrega do serviço: correções, ajustes e melhorias para o seu projeto seguir rápido, seguro e evoluindo com o seu negócio.</p></div>
+              <div class="faq-body"><p>Sim. O suporte continua mesmo após a entrega do serviço: correções, ajustes e melhorias para o seu projeto seguir rápido e evoluindo com o seu negócio.</p></div>
             </details>
             <details class="faq-item">
               <summary>Como funciona a hospedagem?<svg class="faq-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
