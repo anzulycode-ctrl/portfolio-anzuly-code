@@ -43,7 +43,7 @@
         --font-body: "Manrope", system-ui, sans-serif;
       }
       * { box-sizing: border-box; }
-      html { scroll-behavior: smooth; }
+      html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
       body {
         margin: 0;
         background: var(--bg);
@@ -570,7 +570,7 @@
       }
       .modal .m-cat { color: var(--violet); font-weight: 800; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 0.4rem; }
       .modal h4 { font-family: var(--font-display); font-size: 1.02rem; margin: 1.5rem 0 0.5rem; }
-      .modal p, .modal li { color: var(--ink-2); font-size: 0.97rem; }
+      .modal p, .modal li, .modal li span { color: var(--ink-2); font-size: 0.97rem; font-weight: 400; line-height: 1.6; }
       .modal ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.45rem; }
       .modal ul li { display: flex; gap: 0.55rem; align-items: baseline; }
       .modal ul li svg { color: var(--violet); flex: none; transform: translateY(2px); }
